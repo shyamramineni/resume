@@ -1,9 +1,9 @@
 {
     "profile": {
         "name": "Shyam Ramineni",
-        "title": "Senior Manager",
+        "title": "Engineering Manager",
         "avatar": "avatar.jpg",
-        "summary": "Engineering Manager with proven experience in Telecom, Insurance and HR domains. I handle Digital Channels for a large Mobile Network operator. I am responsible for both Web and Mobile applications which integrate with the BSS and OSS stack in the back end. These Apps are first touch points in customer journey and handle eCommerce, and Self Service functionality for all the customers. I handle the Delivery for major Product roll outs, Network Changes, Marketing campaigns."
+        "summary": "I lead engineering teams that build and run customer-facing digital channels: web and mobile eCommerce and self-care apps for large telecom operators, integrated with BSS/OSS, Salesforce and AEM. I have over 20 years in software, including 10+ in engineering management, leading distributed teams of up to 20 engineers across the US, Mexico, Ukraine, Vietnam and India. I own delivery, architecture, financials and team growth. Highlights: FMLA/STD automation at Verizon saving $2M a year, a $9M time-and-attendance platform, and a React Native app used by about 120K employees."
     },
     "contact": {
         "email": "raminenishyam90@gmail.com",
@@ -22,13 +22,13 @@
             "location": "",
             "color": "primary",
             "responsibilities": [
-                "Lead the Development of key go-to-market initiatives for a Telstra which is Telecom Service Provider in Australia. Responsible for Solution Architecture.",
-                "I work on Solution Design, and API Design, for key business initiatives.",
-                "Responsible for the Delivery pipeline from writing code, unit testing, quality gates, static code analysis, and CI\\CD pipelines.",
-                "Responsible for key integration touch points from third-party integrations, and Salesforce Database integrations.",
-                "I am responsible for L3 support, and I have good knowledge of the observability stack, which contains tools like CloudFoundry, Splunk, and Newrelic.",
-                "I have worked in a complex environment that involves Microservices, Microfrontends, Cloufoundry, AEM, Salesforce, Splunk, and Newrelic.",
-                "Responsible for Technical Delivery, and managed a delivery team of close to 25 members with a mix of FE and BE capabilities."
+                "Lead the development of key go-to-market initiatives for Telstra, a telecom service provider in Australia, and own the solution architecture.",
+                "Drive solution design and API design for key business initiatives.",
+                "Own the delivery pipeline: coding standards, unit testing, quality gates, static code analysis and CI/CD pipelines.",
+                "Own key integration touch points, including third-party integrations and Salesforce integrations.",
+                "Own L3 support and production observability using Cloud Foundry, Splunk and New Relic.",
+                "Work across a complex stack of microservices, micro-frontends, Cloud Foundry, AEM, Salesforce, Splunk and New Relic.",
+                "Responsible for technical delivery, managing a team of about 20 frontend and backend engineers."
             ]
         },
         {
@@ -40,7 +40,7 @@
             "responsibilities": [
                 "Part of the Solution Delivery Team that implements BSS and OSS software with focus on Digital channels for a very large Mobile Network Operator in Japan.",
                 "I am responsible for Digital Channels, both Web and Mobile. We handle eCommerce and Self Care functionality, with focus on User experience, Solution delivery.",
-                "Product owner of Digital channels and I play key role in Requirement Assessment, Estimations, Design Review, and Delivery and L support of the Digital Channels.",
+                "Product owner of Digital channels and I play key role in Requirement Assessment, Estimations, Design Review, and delivery and L3 support of the Digital Channels.",
                 "Lead development team spread across, US, Mexico, Ukraine, Vietnam and India. Handle Performance Management, Skill Management for the team members.",
                 "Manage Delivery of a project, with focus on Financials, Vendor Management and Risk Management. I handle all Stakeholder communication related to project delivery, milestones, and changes to project scope."
             ]
@@ -53,9 +53,9 @@
             "color": "secondary",
             "responsibilities": [
                 "I am the Technical manager and Product owner for HR Services, Time and Attendance, Workforce Management applications.",
-                "I lead the development of new User Experience layer on top of Vendor product(Infor HCM). This angular app has close to 9K loc.",
+                "I lead the development of new User Experience layer on top of Vendor product(Infor HCM). This Angular app has close to 9K loc.",
                 "This new application has 6 different Time Sheets for different employee groups like Retail, IT Project, Construction, Call Center, Management Employees. This was a 9m$ project.",
-                "I lead development Corporate Mobile App based on React Native framework. This App is used by all close 120K employees to view and update Time, Leave, Attendance, and Pay Information.",
+                "I led development of the corporate Mobile App based on React Native framework. This App is used by about 120K employees to view and update Time, Leave, Attendance, and Pay Information.",
                 "I lead the design and development of Microservices for complicated Time Entry touch points and HRIS integrations.",
                 "Skill Development, Team Building and Performance Management."
             ]
@@ -78,21 +78,21 @@
     "skills": [
         "Java",
         "J2EE",
-        "RestApi",
+        "REST APIs",
         "Groovy",
         "Scala",
-        "SpringMVC/Boot",
+        "Spring MVC / Boot",
         "AWS",
         "DynamoDB",
-        "Cloudfront S3",
+        "CloudFront, S3",
         "Apigee",
-        "Nodejs",
+        "Node.js",
         "Microservices",
         "EC2",
-        "Angularjs",
-        "Reactjs",
+        "AngularJS",
+        "React.js",
         "Kafka",
-        "Cloudformation",
+        "CloudFormation",
         "Docker",
         "Kubernetes",
         "Route53",
@@ -100,7 +100,7 @@
         "Redis",
         "Product Development",
         "Change Management",
-        "Mongodb",
+        "MongoDB",
         "React Native",
         "Flutter",
         "Generative AI"
@@ -108,11 +108,11 @@
     "certificates": [
         {
             "name": "AWS Certified Solutions Architect",
-            "meta": "Associate"
+            "meta": "Associate (2018)"
         },
         {
-            "name": "AWS Certified Solutions Developer",
-            "meta": "Associate"
+            "name": "AWS Certified Developer",
+            "meta": "Associate (2018)"
         },
         {
             "name": "Architect Readiness Programme",
