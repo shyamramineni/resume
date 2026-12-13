@@ -9,10 +9,12 @@
         "email": "raminenishyam90@gmail.com",
         "phone": "+91 8978719494",
         "location": "Hyderabad, India",
-        "linkedin": {
-            "url": "https://linkedin.com/in/shyam-ramineni",
-            "display": "linkedin.com/in/shyam-ramineni"
-        }
+        "links": [
+            {
+                "url": "https://linkedin.com/in/shyam-ramineni",
+                "display": "linkedin.com/in/shyam-ramineni"
+            }
+        ]
     },
     "experience": [
         {

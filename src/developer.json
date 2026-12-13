@@ -1,0 +1,129 @@
+{
+    "profile": {
+        "name": "Shyam Ramineni",
+        "title": "Senior Software Engineer / Tech Lead · Java, Spring Boot, AWS, Microservices",
+        "avatar": "../avatar.jpg",
+        "summary": "Backend-focused software engineer with 20+ years building and running large-scale systems in Java, Spring Boot, microservices and AWS, with React and React Native on the front end. I design APIs and services, own CI/CD and code quality, and debug production issues with Splunk and New Relic. For the last 2 years I have worked hands-on with AI-assisted development (GitHub Copilot, Claude Code, Spec Kit, BMAD) and built custom AI agents and skills that automate framework and JDK upgrades, security fixes and routine dev-to-deploy work, cutting upgrade time by 60 to 70%. Domain depth in telecom digital channels, eCommerce and HR/payroll platforms."
+    },
+    "contact": {
+        "email": "raminenishyam90@gmail.com",
+        "phone": "+91 8978719494",
+        "location": "Hyderabad, India · Open to remote",
+        "links": [
+            {
+                "url": "https://github.com/shyamramineni",
+                "display": "github.com/shyamramineni"
+            }
+        ]
+    },
+    "experience": [
+        {
+            "role": "Technical Lead and Solution Architect (Sr Manager - Projects)",
+            "company": "Cognizant · Client: Telstra (Australia)",
+            "period": "12/2023 - Present",
+            "location": "",
+            "color": "primary",
+            "responsibilities": [
+                "Built custom AI agents and skills on GitHub Copilot and Claude Code that automate Spring framework and JDK upgrades, security vulnerability fixes, and the dev-to-deploy workflow for routine tasks, cutting upgrade time by 60 to 70%.",
+                "Introduced spec-driven development (Spec Kit, BMAD) and AI-assisted coding across a 20-engineer frontend and backend team.",
+                "Own solution and API design for go-to-market features on a microservices and micro-frontend platform running on Cloud Foundry.",
+                "Design and own third-party and Salesforce integrations, plus AEM-based digital channel touch points.",
+                "Set up the engineering pipeline: coding standards, unit testing, static code analysis, quality gates and CI/CD.",
+                "Own L3 support and production observability with Splunk and New Relic: triage, root cause analysis and fixes for production incidents."
+            ]
+        },
+        {
+            "role": "Technical Lead, Digital Channels",
+            "company": "Netcracker Technologies · Client: large Japanese mobile operator",
+            "period": "07/2022 - 09/2023",
+            "location": "Hyderabad, India",
+            "color": "secondary",
+            "responsibilities": [
+                "Technical owner of web and mobile eCommerce and self-care channels integrated with Netcracker BSS/OSS.",
+                "Led requirement assessment, estimation and design reviews for new channel features, and handled L3 production support.",
+                "Coordinated a distributed development team across the US, Mexico, Ukraine, Vietnam and India."
+            ]
+        },
+        {
+            "role": "Technical Lead and Architect, HR Platforms",
+            "company": "Verizon Data Services (transitioned to Infosys)",
+            "period": "01/2019 - 06/2022",
+            "location": "Hyderabad, India",
+            "color": "secondary",
+            "responsibilities": [
+                "Designed and led development of Java/Spring Boot microservices for complex time-entry flows and HRIS integrations.",
+                "Led a new Angular user experience layer on top of Infor HCM, with 6 timesheet types for retail, IT, construction, call center and management employees (a $9M program).",
+                "Led development of the corporate React Native app used by about 120K employees to view and update time, leave, attendance and pay."
+            ]
+        },
+        {
+            "role": "Solution Architect and Engineering Lead",
+            "company": "Verizon Data Services",
+            "period": "04/2015 - 12/2018",
+            "location": "Hyderabad, India",
+            "color": "secondary",
+            "responsibilities": [
+                "Designed the system architecture for automating short-term disability (STD) and FMLA processing, saving $2M a year.",
+                "Architected and led data center migrations for large internal HR applications.",
+                "Owned application security, code quality and refactoring for the HR application portfolio.",
+                "Supported US payroll close operations."
+            ]
+        }
+    ],
+    "skills": [
+        "Java",
+        "Spring Boot / Spring MVC",
+        "Microservices",
+        "REST API Design",
+        "Kafka",
+        "AWS (EC2, S3, CloudFront, DynamoDB, Route53, CloudFormation)",
+        "Docker",
+        "Kubernetes",
+        "Cloud Foundry",
+        "Redis",
+        "MongoDB",
+        "Apigee",
+        "Node.js",
+        "React.js",
+        "React Native",
+        "Angular",
+        "Groovy",
+        "Scala",
+        "CI/CD",
+        "Splunk",
+        "New Relic",
+        "Salesforce Integration",
+        "GitHub Copilot",
+        "Claude Code",
+        "AI Agents and Skills",
+        "Spec-Driven Development (Spec Kit, BMAD)",
+        "Generative AI"
+    ],
+    "certificates": [
+        {
+            "name": "AWS Certified Solutions Architect",
+            "meta": "Associate (2018)"
+        },
+        {
+            "name": "AWS Certified Developer",
+            "meta": "Associate (2018)"
+        },
+        {
+            "name": "Architect Readiness Programme",
+            "meta": "IIT, Chennai"
+        },
+        {
+            "name": "Sun Certified Java Developer (Java2)"
+        },
+        {
+            "name": "Sun Certified Web Component Developer"
+        }
+    ],
+    "education": [
+        {
+            "degree": "Bachelor of Technology",
+            "school": "Jawaharlal Nehru Technological University",
+            "period": "08/1998 - 04/2002"
+        }
+    ]
+}
