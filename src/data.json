@@ -28,7 +28,8 @@
                 "Own key integration touch points, including third-party integrations and Salesforce integrations.",
                 "Own L3 support and production observability using Cloud Foundry, Splunk and New Relic.",
                 "Work across a complex stack of microservices, micro-frontends, Cloud Foundry, AEM, Salesforce, Splunk and New Relic.",
-                "Responsible for technical delivery, managing a team of about 20 frontend and backend engineers."
+                "Responsible for technical delivery, managing a team of about 20 frontend and backend engineers.",
+                "Led the team of 20 to AI-assisted development with GitHub Copilot, Claude Code and spec-driven workflows (Spec Kit, BMAD). Built custom AI agents and skills that automate framework and JDK upgrades, security vulnerability fixes, and the development-to-deployment workflow for routine tasks, cutting upgrade time by 60 to 70%."
             ]
         },
         {
@@ -103,7 +104,12 @@
         "MongoDB",
         "React Native",
         "Flutter",
-        "Generative AI"
+        "Generative AI",
+        "AI-Assisted Development",
+        "GitHub Copilot",
+        "Claude Code",
+        "AI Agents and Skills",
+        "Spec-Driven Development"
     ],
     "certificates": [
         {
