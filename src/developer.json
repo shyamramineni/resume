@@ -101,6 +101,10 @@
     ],
     "certificates": [
         {
+            "name": "Claude Certified Architect – Foundations",
+            "meta": "Anthropic (2026)"
+        },
+        {
             "name": "AWS Certified Solutions Architect",
             "meta": "Associate (2018)"
         },
